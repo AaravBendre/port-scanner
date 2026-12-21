@@ -26,8 +26,9 @@ Requires Python [3.x]. No third-party packages.
 ## Usage
 ```
 python scanner.py <host> -p <start>-<end> [-t <timeout>]
-try python3 if an error occurs with just python
 ```
+Note*: try python3 if an error occurs with just python
+
 | Option | What it does | Example |
 |---|---|---|
 | `host` | Machine to scan | `127.0.0.1` |
